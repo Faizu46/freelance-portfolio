@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faizan Khan - DevOps and Cloud Engineer</title>
+    <meta name="description" content="Portfolio of Faizan Khan, a DevOps and Cloud Engineer specializing in AWS, Docker, Kubernetes, and CI/CD.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Dev<span>Ops</span>.</a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link btn-primary-sm">Hire Me</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container grid">
+            <div class="hero-content animate-on-load">
+                <h2 class="subtitle">Hello, I am Faizan Khan</h2>
+                <h1 class="title">DevOps and Cloud Engineer</h1>
+                <p class="description">I help automate, deploy, and scale applications using Docker, CI CD, and AWS.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/Faizu46" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/in/faizan-khan-8b0aa027a" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="hero-image animate-on-load-delay">
+                <div class="abstract-shape">
+                    <div class="glow-orb"></div>
+                    <i class="fa-brands fa-aws hero-icon img-1"></i>
+                    <i class="fa-brands fa-docker hero-icon img-2"></i>
+                    <i class="fa-solid fa-server hero-icon img-3"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-title text-center animate-on-scroll">
+                <h2>About Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content grid animate-on-scroll" style="grid-template-columns: 1fr; text-align: center;">
+                <div class="about-text" style="max-width: 800px; margin: 0 auto; text-align: center;">
+                    <p>I am a DevOps and Cloud Engineer focused on streamlining development and cloud operations. My expertise lies in designing robust, scalable, and secure cloud infrastructures to power modern applications.</p>
+                    <p>With a strong foundation in problem-solving and automation, I deploy CI/CD pipelines, containerize projects for seamless delivery, and implement monitoring strategies that keep systems running smoothly.</p>
+                </div>
+            </div>
+            <div class="section-cta animate-on-scroll" style="margin-top: 3rem;">
+                <a href="#contact" class="btn btn-outline">Hire Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section bg-darker">
+        <div class="container">
+            <div class="section-title text-center animate-on-scroll">
+                <h2>Technical Skills</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="skills-grid grid animate-on-scroll">
+                <div class="skill-card">
+                    <i class="fa-brands fa-docker skill-icon"></i>
+                    <h3>Docker</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-dharmachakra skill-icon"></i>
+                    <h3>Kubernetes</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-aws skill-icon"></i>
+                    <h3>AWS</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-code-branch skill-icon"></i>
+                    <h3>CI CD</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-github skill-icon"></i>
+                    <h3>GitHub Actions</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-gitlab skill-icon"></i>
+                    <h3>GitLab</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-linux skill-icon"></i>
+                    <h3>Linux</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-chart-line skill-icon"></i>
+                    <h3>Monitoring Tools</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+        <div class="container">
+            <div class="section-title text-center animate-on-scroll">
+                <h2>Services I Offer</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="services-grid grid animate-on-scroll">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>CI CD Pipeline Setup</h3>
+                    <p>Automate your build, test, and deployment process using modern tools.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-box-open"></i></div>
+                    <h3>Dockerization of Applications</h3>
+                    <p>Convert your application into a scalable and portable container.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-brands fa-aws"></i></div>
+                    <h3>AWS Deployment</h3>
+                    <p>Deploy your application securely on AWS using best practices.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-server"></i></div>
+                    <h3>Kubernetes Deployment</h3>
+                    <p>Deploy and manage containerized applications in a cluster environment.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Website Deployment</h3>
+                    <p>Deploy static or dynamic websites efficiently.</p>
+                </div>
+            </div>
+            <div class="section-cta animate-on-scroll">
+                <a href="#contact" class="btn btn-outline">Let's Work Together</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section bg-darker">
+        <div class="container">
+            <div class="section-title text-center animate-on-scroll">
+                <h2>Featured Projects</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="projects-grid grid animate-on-scroll">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Dockerizing Python Application</h3>
+                        <p>Containerized a Python application using Docker to ensure consistent deployment across environments.</p>
+                        <div class="tech-stack">
+                            <span>Docker</span><span>Python</span>
+                        </div>
+                        <div class="project-links mt-auto">
+                            <a href="https://github.com/Faizu46" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Python Application with CI CD</h3>
+                        <p>Built an automated CI CD pipeline to build, test, and deploy a Python application.</p>
+                        <div class="tech-stack">
+                            <span>GitHub Actions</span><span>Docker</span><span>Python</span>
+                        </div>
+                        <div class="project-links mt-auto">
+                            <a href="https://github.com/Faizu46" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Full Stack Application</h3>
+                        <p>Developed and deployed a full stack application with backend and frontend integration.</p>
+                        <div class="tech-stack">
+                            <span>Node.js</span><span>React</span><span>MongoDB</span><span>Docker</span>
+                        </div>
+                        <div class="project-links mt-auto">
+                            <a href="https://github.com/Faizu46" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Next.js Website Builder App</h3>
+                        <p>Created a modern website builder application using Next.js with responsive UI.</p>
+                        <div class="tech-stack">
+                            <span>Next.js</span><span>JavaScript</span>
+                        </div>
+                        <div class="project-links mt-auto">
+                            <a href="https://github.com/Faizu46" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Java Assistant</h3>
+                        <p>Built a Java-based assistant application with core functionality and logic implementation.</p>
+                        <div class="tech-stack">
+                            <span>Java</span>
+                        </div>
+                        <div class="project-links mt-auto">
+                            <a href="https://github.com/Faizu46" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-cta animate-on-scroll">
+                <a href="https://github.com/Faizu46" target="_blank" class="btn btn-primary-sm">View More on GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me Section -->
+    <section class="why-choose-me section">
+        <div class="container grid animate-on-scroll" style="grid-template-columns: 1fr; max-width: 800px;">
+            <div class="why-text text-center">
+                <h2>Why Choose Me?</h2>
+                <div class="underline"></div>
+                <ul style="text-align: left; display: inline-block;">
+                    <li><i class="fas fa-check"></i> <strong>Fast delivery:</strong> Respecting deadlines to keep your projects on schedule.</li>
+                    <li><i class="fas fa-check"></i> <strong>Clean and scalable solutions:</strong> Architectures that grow seamlessly with your application.</li>
+                    <li><i class="fas fa-check"></i> <strong>Strong communication:</strong> Clear transparency and collaboration across the development cycle.</li>
+                    <li><i class="fas fa-check"></i> <strong>Real project experience:</strong> Proven deployments delivering measurable impact.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section bg-darker">
+        <div class="container">
+            <div class="section-title text-center animate-on-scroll">
+                <h2>Get In Touch</h2>
+                <div class="underline"></div>
+                <p class="contact-subtitle">Ready to optimize your infrastructure? Let's discuss your project.</p>
+            </div>
+            <div class="contact-grid grid animate-on-scroll">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:fk184128@gmail.com" style="color: var(--text-secondary);">fk184128@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-brands fa-linkedin"></i></div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p><a href="https://linkedin.com/in/faizan-khan-8b0aa027a" target="_blank" style="color: var(--text-secondary);">linkedin.com/in/faizan-khan-8b0aa027a</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-brands fa-github"></i></div>
+                        <div>
+                            <h4>GitHub</h4>
+                            <p><a href="https://github.com/Faizu46" target="_blank" style="color: var(--text-secondary);">github.com/Faizu46</a></p>
+                        </div>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fas fa-paper-plane"></i></button>
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Faizan <span>Khan</span>.</div>
+                <div class="social-links">
+                    <a href="https://github.com/Faizu46" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/in/faizan-khan-8b0aa027a" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
